@@ -38,12 +38,12 @@ export function SiteHeader({ activePath }: SiteHeaderProps) {
         className="font-display flex min-w-0 items-center gap-3 text-sm font-semibold tracking-tight text-white"
       >
         <img
-          src="/favicon.svg"
+          src="/brand/bau-de-berries-marca.svg"
           alt=""
           aria-hidden="true"
           className="size-9 shrink-0"
         />
-        <span className="truncate">Desenvolvedores de Jogos</span>
+        <span className="truncate">Baú de Berries</span>
       </a>
 
       <nav
